@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width,initial-scale=1" name="viewport"/>
+<title>P1 / PLUTO — Gaming Portfolio</title>
+<meta name="description" content="Explore Pluto’s game development portfolio and play original browser games from P1 Studios.">
+<meta name="application-name" content="P1 Studios">
+<link rel="icon" type="image/x-icon" href="favicon.ico">
+<link rel="icon" type="image/png" sizes="16x16" href="favicon-16x16.png">
+<link rel="icon" type="image/png" sizes="32x32" href="favicon-32x32.png">
+<link rel="icon" type="image/svg+xml" sizes="any" href="favicon.svg">
+<link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png">
+<meta property="og:site_name" content="P1 Studios">
+<meta property="og:type" content="website">
+<meta property="og:title" content="P1 / PLUTO — Gaming Portfolio">
+<meta property="og:description" content="Explore Pluto’s game development portfolio and play original browser games from P1 Studios.">
+<meta property="og:image" content="social-preview.jpg">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="PLUTO gaming portfolio with the official portrait.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="social-preview.jpg">
+<meta name="twitter:image:alt" content="PLUTO gaming portfolio with the official portrait.">
+<style>#handoff::before{content:"";position:absolute;left:50%;top:50%;width:28px;height:28px;transform:translate(-50%,-103px);background:url("favicon.svg") center/contain no-repeat}</style>
+
+<link rel="stylesheet" href="styles.css">
+</head>
+<body class="lock-scroll">
+<section class="boot" id="boot"><video class="hidden" id="video" playsinline="" preload="none" src="assets/intro.mp4"></video>
+<div class="boot-panel hidden" id="bootPanel">
+</div>
+<div class="boot-tools hidden" id="bootTools">
+</div>
+</section>
+<section aria-label="PLUTO interactive hero" class="main hidden" id="main">
+<iframe allow="fullscreen" id="plutoFrame" scrolling="no" title="PLUTO interactive particle portrait"></iframe>
+<div id="handoff" aria-label="Loading particle interface">
+<svg viewBox="0 0 120 120"><circle cx="60" cy="60" r="47" fill="none" stroke="#2b1019" stroke-width="2"/><circle cx="60" cy="60" r="47" fill="none" stroke="#9f263d" stroke-width="2.5" stroke-linecap="round" transform="rotate(-90 60 60)" stroke-dasharray="295.31" stroke-dashoffset="295.31"/>
+</svg><span role="status">0%</span>
+</div>
+<div id="heroFallback" hidden>
+<div class="fallbackWord">PLUTO</div><img src="assets/portrait.png" alt="Pluto portrait"><button class="anime" id="fallbackReveal">Reveal</button>
+</div>
+</section>
+<main class="personal hidden" id="personal">
+<nav class="nav" aria-label="Portfolio navigation">
+<div class="brand">[P1] <span class="mono" style="font-size:9px">PLUTO</span>
+</div>
+<div class="navlinks"><a class="pill" href="#about"><i>◉</i><span>Profile</span></a><a class="pill" href="#work"><i>✷</i><span>Projects</span></a><a class="pill" href="#process"><i>⚒</i><span>Skills</span></a><a class="pill" href="#gaming"><i>◇</i><span>Gaming</span></a>
+</div>
+</nav>
+<section class="hero" id="about">
+<div><span class="tag">01 / Player profile</span>
+<h1>Hey, I'm<br><em>Pluto</em><span>.</span>
+</h1>
+<div class="roles"><span>Gamer</span><span>Game tester</span><span>QA manager</span>
+</div>
+<p>I enjoy gaming, testing games and exploring the creative side of interactive worlds. I also manage Discord servers and coordinate teams. I'm currently working on an open-world ASCII-style game and want to take my passion for gaming into competitive esports.</p>
+<div class="actions"><button class="anime" data-go="work">Explore my projects ↗</button><button class="anime" data-go="gaming">My gaming side ↗</button>
+</div>
+</div>
+<div class="portrait"><img src="assets/portrait.png" alt="Pluto's illustrated portrait"/><span class="mono corner">[P1]</span><span class="tag">PLUTO / Player profile</span>
+</div>
+</section>
+<div class="strip"><span class="mono">✳ Play. Test. Create.</span><label class="mono">Motion <button aria-checked="true" aria-label="Motion effects" class="switch" id="motion" role="switch"></button></label><span class="mono">Always exploring ↘</span>
+</div>
+<section class="section" id="work">
+<div class="section-top">
+<div><span class="mono">02 / Selected projects</span>
+<h2>Project archive.</h2>
+</div>
+<p>My experiments with making games, from a paused first project to a new open-world idea.</p>
+</div>
+<div class="filters"><button class="anime" data-filter="all" aria-pressed="true">All projects</button><button class="anime" data-filter="current" aria-pressed="false">In progress</button><button class="anime" data-filter="paused" aria-pressed="false">Paused</button>
+</div>
+<div class="projects official-projects">
+<article class="project" data-type="current">
+<div class="art ascii-art" aria-label="Decorative ASCII landscape concept, not gameplay footage"><pre aria-hidden="true">           .      *         .
+      .        /\           
+        /\    /  \    /\    
+       /  \__/    \__/  \   
+  ____/                  \__
+  . . .  #   #   . . . . .  
+  ~ ~ ~ ~    @   ~ ~ ~ ~ ~  
+  . . .  #   #   . . . . .  </pre><span class="art-label mono">ASCII / concept artwork</span>
+</div>
+<div class="project-meta"><span class="tag status-current">● In progress</span><span class="mono">01</span>
+</div>
+<h3>Untitled ASCII world</h3>
+<p>My current open-world game project, built around an ASCII-art visual style. The title is still undecided.</p><button data-dialog="ascii">Project details ↗</button>
+</article>
+<article class="project" data-type="paused">
+<div class="art void-art" aria-label="Abstract asteroid concept artwork, not gameplay footage">
+<svg viewBox="0 0 320 180" aria-hidden="true"><g fill="#9b8f99" opacity=".7"><circle cx="35" cy="26" r="1"/><circle cx="243" cy="35" r="1.5"/><circle cx="295" cy="120" r="1"/><circle cx="80" cy="140" r="1"/><circle cx="205" cy="155" r="1"/><circle cx="160" cy="18" r="1"/></g><g fill="none" stroke="#d99ba8" stroke-width="1.3"><path d="M126 29l53 8 43 39-11 52-46 24-54-17-29-49z"/><path d="M126 29l21 52 75-5M147 81l18 71M82 86l65-5 64 47M111 135l36-54 32-44"/><circle cx="159" cy="90" r="76" stroke-dasharray="2 7" opacity=".35"/><path d="M20 160h280" opacity=".2"/></g>
+</svg><span class="art-label mono">Archive / concept artwork</span>
+</div>
+<div class="project-meta"><span class="tag status-paused">Ⅱ Paused</span><span class="mono">02</span>
+</div>
+<h3>Void Astroids</h3>
+<p>My first attempt at making a game. Development is currently stopped, but it remains part of my creative journey.</p><button data-dialog="void">Project details ↗</button>
+</article>
+<article class="project dispatch-project" data-type="current" aria-labelledby="dispatch-project-title">
+<div>
+<span class="tag status-current">● Playable · v1.0</span>
+<h3 id="dispatch-project-title">Last Light Dispatch</h3>
+<p>Deliver the last print through a working harbor. A five-chapter courier story with changing weather, street traffic and three endings.</p>
+</div>
+<a class="dispatch-launch" href="games/last-light/">Play Last Light Dispatch</a>
+</article>
+</div>
+</section>
+<section class="section" id="process">
+<div class="section-top">
+<div><span class="mono">03 / Player abilities</span>
+<h2>Skill tree.</h2>
+</div>
+<p>My interests and tools across game testing, communities, programming and creative game development.</p>
+</div>
+<div class="skills-grid">
+<article class="info"><span class="tag">01 / Quality</span>
+<h3>Testing & QA</h3>
+<p>Game testing and QA management.</p>
+<div class="skill-chips"><span>Game testing</span><span>QA management</span>
+</div>
+</article>
+<article class="info"><span class="tag">02 / Community</span>
+<h3>Team & server management</h3>
+<p>Managing Discord communities and coordinating server teams.</p>
+<div class="skill-chips"><span>Discord</span><span>Server management</span><span>Team coordination</span>
+</div>
+</article>
+<article class="info"><span class="tag">03 / Programming</span>
+<h3>Languages & web</h3>
+<p>Programming languages and web technologies I explore.</p>
+<div class="skill-chips"><span>Python</span><span>JavaScript</span><span>Lua</span><span>HTML / CSS</span>
+</div>
+</article>
+<article class="info"><span class="tag">04 / Creativity</span>
+<h3>Game ideas & narrative</h3>
+<p>Exploring how gameplay and stories come together.</p>
+<div class="skill-chips"><span>Storytelling</span><span>Game design</span>
+</div>
+</article>
+</div>
+</section>
+<section class="section" id="gaming">
+<div class="section-top">
+<div><span class="mono">04 / Player preferences</span>
+<h2>Beyond the screen.</h2>
+</div>
+<p>Gaming is more than a hobby for me. It's also something I want to pursue competitively.</p>
+</div>
+<div class="duo">
+<article class="info"><span class="tag">Favourite genres</span>
+<h3>What I play.</h3>
+<div class="genre-list">
+<div><b>01</b> Battle royale</div>
+<div><b>02</b> Story-driven games</div>
+<div><b>03</b> Open-world games</div>
+<div><b>04</b> And more</div>
+</div>
+</article>
+<article class="info goal"><span class="tag">Future objective</span>
+<h3>Road to esports.</h3>
+<p>My ambition is to become an esports player or take part in major tournaments. I want to keep improving as a player and find opportunities in competitive gaming.</p>
+<div class="goal-mark mono">◇ NEXT OBJECTIVE / COMPETITIVE PLAY</div>
+</article>
+</div>
+</section>
+<section class="contact" id="contact"><span class="mono">05 / Connection</span>
+<h2>See you<br>in-game<span>.</span>
+</h2>
+<p>From testing games to managing communities and exploring competitive play, this is my corner of the gaming world.</p>
+<p class="mono contact-pending">Contact and social links coming later.</p>
+</section>
+<footer class="footer"><span class="mono">[P1] / PLUTO — Official portfolio</span><button id="back">↑ Back to main interface</button>
+</footer>
+</main>
+<dialog id="modal"><span class="mono">P1 / Project archive</span>
+<h2 id="modalTitle">
+</h2>
+<p id="modalText">
+</p><button class="anime" id="close">Close ×</button>
+</dialog>
+<script src="site.js">
+</script>
+</body></html>

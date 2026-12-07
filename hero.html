@@ -1,0 +1,56 @@
+<!doctype html><html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>PLUTO — Portrait in Dots · P1 Studios</title>
+<meta name="description" content="Explore the interactive particle portrait from the P1 / PLUTO gaming portfolio.">
+<meta name="application-name" content="P1 Studios">
+<link rel="icon" type="image/x-icon" href="favicon.ico">
+<link rel="icon" type="image/png" sizes="16x16" href="favicon-16x16.png">
+<link rel="icon" type="image/png" sizes="32x32" href="favicon-32x32.png">
+<link rel="icon" type="image/svg+xml" sizes="any" href="favicon.svg">
+<link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png">
+<meta property="og:site_name" content="P1 Studios">
+<meta property="og:type" content="website">
+<meta property="og:title" content="PLUTO — Portrait in Dots · P1 Studios">
+<meta property="og:description" content="Explore the interactive particle portrait from the P1 / PLUTO gaming portfolio.">
+<meta property="og:image" content="social-preview.jpg">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="PLUTO gaming portfolio with the official portrait.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="social-preview.jpg">
+<meta name="twitter:image:alt" content="PLUTO gaming portfolio with the official portrait.">
+<style>#loading::before{content:"";position:absolute;left:50%;top:50%;width:28px;height:28px;transform:translate(-50%,-103px);background:url("favicon.svg") center/contain no-repeat}</style>
+
+<link rel="stylesheet" href="hero.css">
+</head>
+<body>
+<main id="stage" aria-label="Interactive PLUTO portrait">
+<svg id="banner" viewBox="0 0 1600 900" preserveAspectRatio="none" aria-hidden="true">
+<defs>
+<linearGradient id="word" x1="0%" y1="0%" x2="0%" y2="100%"><stop id="a" offset="0" stop-color="#414044"/><stop id="b" offset="1" stop-color="#101014"/>
+</linearGradient>
+<radialGradient id="shade"><stop offset="0" stop-color="#080709" stop-opacity=".83"/><stop offset=".60" stop-color="#080709" stop-opacity=".56"/><stop offset="1" stop-color="#080709" stop-opacity="0"/>
+</radialGradient>
+</defs><text x="800" y="650" text-anchor="middle" font-size="600" font-weight="1000" font-family="Anton,Impact,Arial Black,DejaVu Sans,sans-serif" textLength="1530" lengthAdjust="spacingAndGlyphs" fill="url(#word)">PLUTO</text><ellipse cx="800" cy="450" rx="520" ry="600" fill="url(#shade)"/>
+</svg>
+<canvas id="gl" aria-label="Crimson particle sculpture"></canvas>
+<div id="photoWindow"><img id="photoOverlay" src="assets/portrait.png" alt="Portrait reveal">
+</div>
+<div id="grain">
+</div>
+<div id="vignette">
+</div><button id="reveal" disabled>Reveal</button>
+<div id="loading">
+<svg viewBox="0 0 120 120"><circle cx="60" cy="60" r="47" fill="none" stroke="#2b1019" stroke-width="2"/><circle id="progress" cx="60" cy="60" r="47" fill="none" stroke="#9f263d" stroke-width="2.5" stroke-linecap="round" transform="rotate(-90 60 60)" stroke-dasharray="295.31" stroke-dashoffset="295.31"/>
+</svg><span id="percent" role="status">0%</span>
+</div>
+<div id="error">
+<p>WebGL or assets could not be loaded.</p><small id="detail"></small><button onclick="location.reload()">Retry</button>
+</div>
+</main>
+<script src="hero.js">
+</script>
+</body></html>
